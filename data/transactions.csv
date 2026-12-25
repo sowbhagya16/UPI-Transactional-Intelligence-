@@ -1,0 +1,13 @@
+transaction_id,date,description,amount,type,category,payment_method
+TXN001,2026-12-01,Swiggy,350,DEBIT,Food,UPI
+TXN002,2026-12-01,Salary,25000,CREDIT,Income,UPI
+TXN003,2026-12-02,Amazon,1200,DEBIT,Shopping,UPI
+TXN004,2026-12-02,Electricity Bill,900,DEBIT,Utilities,UPI
+TXN005,2026-12-03,Uber,250,DEBIT,Transport,UPI
+TXN006,2026-12-03,Swiggy,450,DEBIT,Food,UPI
+TXN007,2026-12-04,Friend Transfer,1000,CREDIT,Transfer,UPI
+TXN008,2026-12-04,Amazon,1200,DEBIT,Shopping,UPI
+TXN009,2026-12-05,Netflix,199,DEBIT,Subscription,UPI
+TXN010,2026-12-05,Medical Store,600,DEBIT,Healthcare,UPI
+TXN011,2026-12-06,Uber,300,DEBIT,Transport,UPI
+TXN012,2026-12-06,Swiggy,280,DEBIT,Food,UPI
