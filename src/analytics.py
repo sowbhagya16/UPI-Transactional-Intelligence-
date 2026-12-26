@@ -1,5 +1,5 @@
 
-from database import get_connection
+from src.database import get_connection
 
 
 # Calculate total money spent.
